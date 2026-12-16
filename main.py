@@ -8,13 +8,10 @@ from bs4 import BeautifulSoup
 from rich import print
 from rich.console import Console
 
-# os.makedirs("downloaded")
+os.makedirs("downloaded", exist_ok=True)
 
 console = Console()
 
-
-
-# crie a pasta "downloaded" no seu diretório se não existir 
 pasta = "downloaded"
 
 
